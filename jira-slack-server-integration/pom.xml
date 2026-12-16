@@ -34,10 +34,6 @@
 
         <!-- Jira API version used during the build -->
         <jira.api.version>12.0.0</jira.api.version>
-        <!-- Compile-time only (provided): no Jira 12 build is on maven-external yet. Jira 12 supplies the classes at runtime.
-             TODO DCPL-4562: remove this property and use ${jira.api.version} once jira-admin-project-config-plugin
-             is published to maven-external for Jira 12. -->
-        <jira.project.config.version>11.3.12</jira.project.config.version>
         <!-- JSM API is versioned separately from Jira; no 12.0.0-QR-<date> build is published -->
         <jira.servicedesk.api.version>12.0.0-QR-0171</jira.servicedesk.api.version>
 
@@ -137,7 +133,7 @@
             <dependency>
                 <groupId>com.atlassian.jira</groupId>
                 <artifactId>jira-admin-project-config-plugin</artifactId>
-                <version>${jira.project.config.version}</version>
+                <version>${jira.api.version}</version>
                 <exclusions>
                     <exclusion>
                         <artifactId>atlassian-spring-scanner-runtime</artifactId>
