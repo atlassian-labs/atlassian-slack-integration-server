@@ -165,6 +165,12 @@
                 <artifactId>atlassian-jira-pageobjects</artifactId>
                 <version>${jira.version}</version>
                 <exclusions>
+                    <!-- Platform 9: crowd-ldap 8.0.0-platform-02 is not on maven-external.
+                         TODO DCPL-4562: remove this exclusion once it is published. -->
+                    <exclusion>
+                        <groupId>com.atlassian.crowd</groupId>
+                        <artifactId>crowd-ldap</artifactId>
+                    </exclusion>
                     <!-- Exclude browser dependencies since transitive ones are publicly unavailable -->
                     <exclusion>
                         <groupId>com.atlassian.browsers</groupId>
