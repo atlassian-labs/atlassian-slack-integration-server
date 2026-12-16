@@ -106,19 +106,6 @@
                         <groupId>com.atlassian.gadgets</groupId>
                         <artifactId>atlassian-gadgets-spi</artifactId>
                     </exclusion>
-                    <!-- Platform 9: internal milestone builds referenced by Jira 12 QR / Crowd 8 POMs, not on maven-external.
-                         Provided by Jira at runtime; the plugin does not use them.
-                         TODO DCPL-4562: remove these two exclusions once atlassian-secrets 7.0.0-m014 and
-                         platform-security-guardian 2.0.0-m011 are on maven-external
-                         (or the Jira 12 / Crowd 8 POMs and the platform-deps BOM reference published versions). -->
-                    <exclusion>
-                        <groupId>com.atlassian.secrets</groupId>
-                        <artifactId>*</artifactId>
-                    </exclusion>
-                    <exclusion>
-                        <groupId>com.atlassian.ptsg</groupId>
-                        <artifactId>*</artifactId>
-                    </exclusion>
                     <!-- opensaml 5 unavailable publicly -->
                     <exclusion>
                         <groupId>org.opensaml</groupId>
@@ -178,12 +165,6 @@
                 <artifactId>atlassian-jira-pageobjects</artifactId>
                 <version>${jira.version}</version>
                 <exclusions>
-                    <!-- Platform 9: crowd-ldap 8.0.0-platform-02 is not on maven-external.
-                         TODO DCPL-4562: remove this exclusion once it is published. -->
-                    <exclusion>
-                        <groupId>com.atlassian.crowd</groupId>
-                        <artifactId>crowd-ldap</artifactId>
-                    </exclusion>
                     <!-- Exclude browser dependencies since transitive ones are publicly unavailable -->
                     <exclusion>
                         <groupId>com.atlassian.browsers</groupId>
